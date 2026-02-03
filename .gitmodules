@@ -1,2 +1,5 @@
 [submodule "s26-project-0-lispwhisperers"]
   url = git@github.com:mines-csci561/s26-project-0-lispwhisperers.git
+
+[submodule "s26-project-1-lispwhisperers"]
+  url = git@github.com:mines-csci561/s26-project-1-lispwhisperers.git
